@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KY Factory | 광저우 여성복 봉제공장</title>
+<meta name="description" content="광저우 백운구, 2011년부터 직접 운영하는 여성복 봉제공장. 원부자재 수배부터 샘플, 메인생산, QC, 한국 배송까지 한 공장에서 진행합니다.">
+<meta property="og:title" content="KY Factory | 광저우 여성복 봉제공장">
+<meta property="og:description" content="원부자재 구매부터 완성까지, 공장이 직접 핸들링합니다.">
+<meta property="og:image" content="line-04.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3ee; --bg2:#ece7de; --ink:#1c1b19; --ink2:#55524b; --line:#d8d2c6;
+  --accent:#b23a2a; --accent-ink:#fff; --dark:#171614; --dark-ink:#efe9de;
+  --max:1120px; --gutter:20px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#151412; --bg2:#1d1b18; --ink:#efe9de; --ink2:#a8a193; --line:#33302b;
+    --accent:#d6523f; --dark:#0e0d0c; --dark-ink:#efe9de;
+  }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:"Noto Sans KR",system-ui,-apple-system,"Segoe UI","Malgun Gothic",sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;font-size:16px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+.serif{font-family:"Noto Serif KR",Georgia,"Batang",serif}
+.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:700}
+h1,h2,h3{font-family:"Noto Serif KR",Georgia,"Batang",serif;line-height:1.3;font-weight:700}
+h2{font-size:clamp(26px,4vw,38px);margin:10px 0 16px}
+h3{font-size:19px}
+p.lead{color:var(--ink2);max-width:640px}
+section{padding:84px 0}
+.alt{background:var(--bg2)}
+
+/* nav */
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:700;letter-spacing:.14em;text-decoration:none;font-size:15px}
+.logo span{color:var(--accent)}
+nav ul{display:flex;gap:26px;list-style:none;align-items:center}
+nav a{text-decoration:none;font-size:14px;color:var(--ink2)}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:13px 26px;border-radius:2px;text-decoration:none;font-weight:500;font-size:15px;border:0;cursor:pointer;font-family:inherit}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+nav a.btn{color:var(--accent-ink);padding:9px 18px;font-size:14px}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--ink);padding:6px 12px;font-family:inherit;cursor:pointer}
+
+/* hero */
+.hero{padding:0;background:var(--dark);color:var(--dark-ink);position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url(line-04.jpg) center 55%/cover no-repeat;opacity:.42}
+.hero-in{position:relative;padding:130px 0 120px;max-width:760px}
+.hero .eyebrow{color:#e8a597}
+.hero h1{font-size:clamp(32px,6vw,58px);margin:18px 0 22px}
+.hero p{font-size:clamp(16px,2vw,19px);color:#d9d2c4;max-width:600px;margin-bottom:34px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero .btn.ghost{color:var(--dark-ink);border-color:#8f887b}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:44px}
+.stat{padding:30px 20px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-family:"Noto Serif KR",serif;font-size:clamp(28px,4vw,42px);line-height:1.1}
+.stat span{font-size:13px;color:var(--ink2)}
+
+/* about */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.two img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.checks{list-style:none;margin-top:22px}
+.checks li{padding:10px 0 10px 26px;border-bottom:1px solid var(--line);position:relative;color:var(--ink2)}
+.checks li::before{content:"";position:absolute;left:2px;top:19px;width:10px;height:10px;background:var(--accent)}
+.checks b{color:var(--ink);font-weight:500}
+
+/* gallery */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 22px}
+.tab{background:transparent;border:1px solid var(--line);color:var(--ink2);padding:8px 16px;border-radius:99px;font-family:inherit;font-size:14px;cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.card{position:relative;border:0;padding:0;cursor:zoom-in;background:var(--bg2);overflow:hidden;aspect-ratio:3/4}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover img{transform:scale(1.04)}
+.card span{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;color:#fff;font-size:13px;text-align:left;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+.card[hidden]{display:none}
+.lb{position:fixed;inset:0;background:rgba(10,9,8,.93);display:none;align-items:center;justify-content:center;z-index:100;padding:20px;flex-direction:column;gap:14px}
+.lb.on{display:flex}
+.lb img{max-height:82vh;max-width:94vw;object-fit:contain}
+.lb p{color:#efe9de;font-size:14px}
+.lb button{position:absolute;top:16px;right:20px;background:none;border:0;color:#fff;font-size:34px;cursor:pointer;line-height:1}
+
+/* items */
+.items{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.items div{background:var(--bg);border:1px solid var(--line);padding:22px}
+.items small{color:var(--accent);font-weight:700;letter-spacing:.1em;font-size:12px}
+.items h3{margin:6px 0 6px}
+.items p{color:var(--ink2);font-size:14.5px}
+
+/* process */
+.steps{list-style:none;margin-top:34px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:70px 1fr 220px;gap:20px;padding:24px 0;border-top:1px solid var(--line);align-items:baseline}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps .n{font-family:"Noto Serif KR",serif;font-size:28px;color:var(--accent)}
+.steps h3{margin-bottom:4px}
+.steps p{color:var(--ink2);font-size:15px}
+.steps em{font-style:normal;font-size:13px;color:var(--ink);background:var(--bg2);padding:5px 10px;justify-self:start}
+.alt .steps em{background:var(--bg)}
+
+/* lead time */
+.lt{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+.lt div{background:var(--dark);color:var(--dark-ink);padding:26px 22px}
+.lt b{font-family:"Noto Serif KR",serif;font-size:34px;display:block;line-height:1.1}
+.lt small{display:block;color:#bdb6a8;font-size:13px;margin-top:6px}
+.note{font-size:13px;color:var(--ink2);margin-top:14px}
+
+/* terms */
+.terms{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:30px}
+.terms div{border:1px solid var(--line);padding:26px;background:var(--bg)}
+.terms small{color:var(--accent);font-weight:700;font-size:12px;letter-spacing:.1em}
+.terms h3{margin:6px 0 8px}
+.terms p{color:var(--ink2);font-size:15px}
+.promise{margin-top:30px;background:var(--dark);color:var(--dark-ink);padding:34px;text-align:center}
+.promise p{font-family:"Noto Serif KR",serif;font-size:clamp(18px,2.6vw,24px);line-height:1.5}
+.promise small{display:block;margin-top:8px;color:#bdb6a8}
+
+/* contact */
+.contact{display:grid;grid-template-columns:5fr 6fr;gap:56px}
+.info dl{margin-top:24px}
+.info dt{font-size:12px;letter-spacing:.12em;color:var(--accent);font-weight:700;margin-top:18px}
+.info dd{color:var(--ink);word-break:break-all}
+.info a{text-decoration:none;border-bottom:1px solid var(--line)}
+.checklist{margin-top:26px;padding:20px;background:var(--bg2);font-size:14px;color:var(--ink2)}
+.checklist b{color:var(--ink)}
+.checklist ul{margin:8px 0 0 18px}
+form{display:grid;gap:14px}
+label{font-size:13px;color:var(--ink2);display:grid;gap:6px}
+input,select,textarea{font-family:inherit;font-size:15px;padding:12px 13px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:2px;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:-1px}
+textarea{min-height:130px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.hint{font-size:12.5px;color:var(--ink2)}
+.ok{display:none;padding:14px;background:var(--bg2);border-left:3px solid var(--accent);font-size:14px}
+.ok.on{display:block}
+
+footer{background:var(--dark);color:#bdb6a8;padding:40px 0;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{color:var(--dark-ink);letter-spacing:.14em}
+
+@media (max-width:860px){
+  section{padding:60px 0}
+  .menu{display:block}
+  nav ul{display:none;position:absolute;top:64px;left:0;right:0;background:var(--bg);flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid var(--line);padding:6px var(--gutter) 14px}
+  nav ul.on{display:flex}
+  nav li a{display:block;padding:12px 0}
+  nav a.btn{text-align:center;margin-top:6px}
+  .two,.contact{grid-template-columns:1fr;gap:34px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(2){border-right:0}
+  .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .items,.terms{grid-template-columns:1fr}
+  .lt{grid-template-columns:repeat(2,1fr)}
+  .steps li{grid-template-columns:44px 1fr;gap:6px 14px}
+  .steps em{grid-column:2}
+  .hero-in{padding:90px 0 80px}
+  .row{grid-template-columns:1fr}
+}
+.faqlist{max-width:760px;margin-top:24px}
+.faqlist details{border-bottom:1px solid rgba(128,128,128,.3);padding:14px 0}
+.faqlist summary{cursor:pointer;font-weight:700;font-size:1.05rem}
+.faqlist p{margin:10px 0 0;line-height:1.7}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">KY <span>FACTORY</span></a>
+    <button class="menu" id="menu" aria-expanded="false" aria-controls="navlist">메뉴</button>
+    <nav aria-label="주요 메뉴">
+      <ul id="navlist">
+        <li><a href="#about">공장 소개</a></li>
+        <li><a href="#inside">내부 전경</a></li>
+        <li><a href="#process">생산 과정</a></li>
+        <li><a href="#terms">거래 조건</a></li>
+        <li><a href="#faq">자주 묻는 질문</a></li>
+        <li><a class="btn" href="#contact">협업 문의</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="hero-bg" role="img" aria-label="봉제 라인에서 작업하는 모습"></div>
+  <div class="wrap hero-in">
+    <div class="eyebrow">Women's Apparel Factory · Guangzhou · Since 2011</div>
+    <h1>원부자재 구매부터 완성까지,<br>공장이 직접 핸들링합니다.</h1>
+    <p>광저우 백운구에서 2011년부터 직접 운영하는 봉제공장입니다. 샘플사·패턴사를 자체 보유해 원부자재 수배부터 샘플, 메인생산, QC까지 한 공장 안에서 진행합니다.</p>
+    <div class="cta">
+      <a class="btn" href="#contact">협업 문의하기</a>
+      <a class="btn ghost" href="#inside">공장 내부 보기</a>
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="two">
+      <div>
+        <div class="eyebrow">About</div>
+        <h2>자체 인력으로 움직이는<br>봉제공장</h2>
+        <p class="lead">우븐과 다이마루를 중심으로 셔츠, 블라우스, 자켓, 원피스, 팬츠, 아우터까지 만듭니다. 패턴부터 재단, 미싱, 검품까지 직접 하기 때문에 샘플과 본 생산의 기준이 어긋나지 않습니다.</p>
+        <ul class="checks">
+          <li><b>샘플사 · 패턴사</b> 자체 보유 (CAD 패턴)</li>
+          <li><b>원부자재 구매대행 · 수배</b> 사진만 있어도 수배 가능</li>
+          <li><b>재단 · 미싱 · QC</b> 자체 라인과 검품장에서 직접</li>
+          <li><b>한국 배송 · 통관</b> 중국 출고부터 한국 도착까지 처리</li>
+        </ul>
+      </div>
+      <img src="line-01.jpg" alt="KY Factory 봉제 라인" loading="lazy">
+    </div>
+    <div class="stats">
+      <div class="stat"><b>2011</b><span>개업</span></div>
+      <div class="stat"><b>60명</b><span>미싱사</span></div>
+      <div class="stat"><b>10명</b><span>사무실 직원</span></div>
+      <div class="stat"><b>광저우</b><span>백운구 · 중국 의류 생산 중심지</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="inside" class="alt">
+  <div class="wrap">
+    <div class="eyebrow">Inside Our Factory</div>
+    <h2>공장 내부 전경</h2>
+    <p class="lead">실제 작업 중인 봉제 라인과 재단·샘플·출고 공간입니다. 사진을 누르면 크게 볼 수 있습니다.</p>
+    <div class="tabs" role="group" aria-label="사진 분류">
+      <button class="tab" data-f="all" aria-pressed="true">전체</button>
+      <button class="tab" data-f="line" aria-pressed="false">봉제 라인</button>
+      <button class="tab" data-f="cut" aria-pressed="false">재단 · 작업장</button>
+      <button class="tab" data-f="sample" aria-pressed="false">샘플 · 출고</button>
+      <button class="tab" data-f="market" aria-pressed="false">원단 수배 · 시장</button>
+    </div>
+    <div class="grid" id="grid">
+      <button class="card" data-c="line"><img src="line-01.jpg" alt="봉제 라인" loading="lazy"><span>봉제 라인</span></button>
+      <button class="card" data-c="line"><img src="line-02.jpg" alt="봉제 라인 작업" loading="lazy"><span>미싱 작업</span></button>
+      <button class="card" data-c="line"><img src="line-03.jpg" alt="봉제 라인 작업" loading="lazy"><span>미싱 작업</span></button>
+      <button class="card" data-c="line"><img src="line-04.jpg" alt="봉제 라인 전경" loading="lazy"><span>봉제 라인 전경</span></button>
+      <button class="card" data-c="line"><img src="line-05.jpg" alt="봉제 라인 전경" loading="lazy"><span>봉제 라인 전경</span></button>
+      <button class="card" data-c="line"><img src="line-06.jpg" alt="봉제 라인" loading="lazy"><span>봉제 라인</span></button>
+      <button class="card" data-c="line"><img src="line-07.jpg" alt="봉제 라인" loading="lazy"><span>봉제 라인</span></button>
+      <button class="card" data-c="cut"><img src="machine.jpg" alt="작업 장비" loading="lazy"><span>작업 장비</span></button>
+      <button class="card" data-c="cut"><img src="cutting-01.jpg" alt="재단 · 작업 공간" loading="lazy"><span>재단 · 작업 공간</span></button>
+      <button class="card" data-c="cut"><img src="cutting-02.jpg" alt="작업 공간" loading="lazy"><span>작업 공간</span></button>
+      <button class="card" data-c="cut"><img src="floor-01.jpg" alt="공장 작업 현장" loading="lazy"><span>공장 현장</span></button>
+      <button class="card" data-c="cut"><img src="floor-02.jpg" alt="공장 작업 현장" loading="lazy"><span>공장 현장</span></button>
+      <button class="card" data-c="sample"><img src="sample-desk.jpg" alt="샘플 · 원단 스와치 작업대" loading="lazy"><span>샘플 · 원단 스와치</span></button>
+      <button class="card" data-c="sample"><img src="packing.jpg" alt="포장 출고" loading="lazy"><span>포장 · 출고</span></button>
+      <button class="card" data-c="market"><img src="fabric-sourcing.jpg" alt="수배한 원부자재" loading="lazy"><span>원부자재 수배</span></button>
+      <button class="card" data-c="market"><img src="market-01.jpg" alt="광저우 원단 시장" loading="lazy"><span>광저우 원단 시장</span></button>
+      <button class="card" data-c="market"><img src="market-02.jpg" alt="광저우 도매 거리" loading="lazy"><span>광저우 도매 거리</span></button>
+    </div>
+
+    <div class="items">
+      <div><small>MAIN ITEMS</small><h3>우븐 · 다이마루</h3><p>셔츠 · 블라우스 · 자켓 · 원피스 · 팬츠 · 아우터</p></div>
+      <div><small>OUR SAMPLES</small><h3>진행 샘플 예시</h3><p>셔츠 원피스 · 트위드 자켓 · 체크 원피스 · 스모킹 블라우스 · 플레어 스커트</p></div>
+      <div><small>IN-HOUSE TEAM</small><h3>한 팀으로 움직입니다</h3><p>샘플사 · 패턴사 · 원부자재 구매대행 · 원부자재 수배 · 재단 · 미싱 · QC</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="eyebrow">Production Process</div>
+    <h2>원부자재 수배부터 QC까지,<br>단계마다 직접.</h2>
+    <ol class="steps">
+      <li><span class="n">01</span><div><h3>원부자재 수배</h3><p>사진만 보내주셔도 원단·부자재를 수배합니다. 원샘플을 받은 뒤 스와치를 수배해 보내드립니다.</p></div><em>사진으로 수배 가능</em></li>
+      <li><span class="n">02</span><div><h3>샘플 제작</h3><p>원샘플, 도식화, 사이트 참고사진 모두 가능합니다. 원샘플이 있으면 가장 정확하고 빠르게 진행됩니다.</p></div><em>1차 샘플 무료 제공</em></li>
+      <li><span class="n">03</span><div><h3>촬영 샘플</h3><p>메인 진행이 확정되면 촬영용 샘플을 제작해 드립니다.</p></div><em>약 5일</em></li>
+      <li><span class="n">04</span><div><h3>메인 생산</h3><p>재단 확정 후 자체 재단·미싱 라인에서 생산합니다.</p></div><em>약 10일</em></li>
+      <li><span class="n">05</span><div><h3>QC · 출고</h3><p>자체 검품장에서 QC 직원이 봉제·치수·마감 상태를 확인한 뒤 출고합니다.</p></div><em>자체 QC</em></li>
+    </ol>
+
+    <h2 style="margin-top:70px;font-size:clamp(22px,3vw,30px)">빠른 샘플, 정확한 납기</h2>
+    <div class="lt">
+      <div><b>약 5일</b><small>신규 샘플 · 원샘플 기준</small></div>
+      <div><b>약 5일</b><small>촬영 샘플 · 메인 진행 후</small></div>
+      <div><b>약 10일</b><small>메인 생산 · 재단 확정 후</small></div>
+      <div><b>14~18일</b><small>리오더 · 재단 14일 + 해상 4일</small></div>
+    </div>
+    <p class="note">※ 원단 수급, 수량, 공장 휴무에 따라 달라질 수 있으며 상담 시 확정합니다. 리오더는 한국 도착 기준입니다.</p>
+  </div>
+</section>
+
+<section id="terms" class="alt">
+  <div class="wrap">
+    <div class="eyebrow">Terms</div>
+    <h2>처음 거래도 부담 없이</h2>
+    <div class="terms">
+      <div><small>01</small><h3>최소 수량 · 스타일당 100장 이하 진행</h3><p>품목별로 협의하며, 거래가 이어지면 수량 추가 협의가 가능합니다.</p></div>
+      <div><small>02</small><h3>한국 배송 · 통관 · 공장에서 논스톱 처리</h3><p>중국 출고부터 한국 도착까지 처리하고, 한국 내 문제는 한국 지사가 직접 대응합니다.</p></div>
+      <div><small>03</small><h3>거래처 · 도매, 브랜드, 온라인 쇼핑몰</h3><p>동대문 밤시장부터 브랜드, 쇼핑몰까지 거래합니다. 고객사 정보는 공개하지 않습니다.</p></div>
+      <div><small>04</small><h3>불량 · 수선</h3><p>출고 후 불량이 발견되면 유상 수선으로 대응해 드립니다.</p></div>
+    </div>
+    <div class="promise">
+      <p>중국 현지에서 공장을 직접 운영하고 있습니다.</p>
+      <small>한국어 상담 · 한국 내 사후 대응은 한국 지사가 담당합니다.</small>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="eyebrow">FAQ</div>
+    <h2>자주 받는 질문</h2>
+    <div class="faqlist">
+      <details><summary>샘플은 며칠 걸리나요?</summary><p>원샘플이 있으면 신규 샘플 약 5일입니다. 원단 수급과 작업량에 따라 달라질 수 있어 상담 때 확정해 드립니다. 1차 샘플은 무료입니다.</p></details>
+      <details><summary>소량도 가능한가요?</summary><p>스타일당 100장 이하도 진행합니다. 품목별로 협의합니다.</p></details>
+      <details><summary>원단을 직접 구해야 하나요?</summary><p>원부자재 구매대행과 수배를 해 드립니다. 원단·부자재 사진만 있어도 수배를 시작할 수 있습니다.</p></details>
+      <details><summary>메인 생산과 리오더 기간은요?</summary><p>메인 생산은 재단 확정 후 약 10일, 리오더는 14~18일(재단 14일 + 해상 4일, 한국 도착 기준)입니다. 상황에 따라 달라질 수 있습니다.</p></details>
+      <details><summary>배송과 통관은 어떻게 하나요?</summary><p>중국 출고부터 한국 도착까지 공장에서 처리합니다. 한국 내 문제는 한국 지사가 대응합니다.</p></details>
+      <details><summary>출고 후 불량이 나오면요?</summary><p>유상 수선으로 대응합니다. 출고 전에는 자체 QC 검품장에서 봉제·치수·마감을 확인합니다.</p></details>
+      <details><summary>문의할 때 무엇을 준비하면 되나요?</summary><p>원샘플(가장 정확하고 빠름), 도식화·참고사진, 원단·부자재 사진, 컬러·사이즈별 예상 수량과 희망 납기를 보내 주세요.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact">
+    <div class="info">
+      <div class="eyebrow">Start a Project</div>
+      <h2>한 스타일부터<br>편하게 문의 주세요</h2>
+      <p class="lead">협업·샘플·견적 문의는 아래 양식 또는 메일, 전화로 받습니다.</p>
+      <dl>
+        <dt>E-MAIL</dt><dd><a href="mailto:13312852767@163.com">13312852767@163.com</a></dd>
+        <dt>한국 지사</dt><dd><a href="tel:+821077698260">010-7769-8260</a></dd>
+        <dt>중국 공장</dt><dd><a href="tel:+8613312852767">+86 133-1285-2767</a></dd>
+        <dt>주소</dt><dd>중국 광저우 백운구<br>广州市白云区德康路棠溪九色三段C栋402</dd>
+      </dl>
+      <div class="checklist">
+        <b>문의 때 이것만 있으면 빨라요</b>
+        <ul>
+          <li>원샘플 (가장 정확하고 빠른 진행)</li>
+          <li>도식화 · 참고사진 (원샘플이 없을 때)</li>
+          <li>원단 · 부자재 사진 (사진만으로 수배 진행)</li>
+          <li>컬러 · 사이즈별 예상 수량, 희망 납기</li>
+        </ul>
+      </div>
+    </div>
+
+    <form id="f" novalidate>
+      <div class="row">
+        <label>이름 / 브랜드명 *<input name="name" required autocomplete="name"></label>
+        <label>회신 받을 메일 *<input name="email" type="email" required autocomplete="email"></label>
+      </div>
+      <div class="row">
+        <label>연락처 (카카오톡 · 위챗 ID 가능)<input name="tel" autocomplete="tel"></label>
+        <label>문의 종류
+          <select name="type">
+            <option>샘플 · 생산 협업</option>
+            <option>견적 문의</option>
+            <option>원부자재 수배</option>
+            <option>공장 방문 · 미팅</option>
+            <option>기타</option>
+          </select>
+        </label>
+      </div>
+      <div class="row">
+        <label>품목<input name="item" placeholder="예) 셔츠 원피스, 자켓"></label>
+        <label>스타일당 예상 수량 · 희망 납기<input name="qty" placeholder="예) 100장 · 12월 말"></label>
+      </div>
+      <label>문의 내용 *<textarea name="msg" required placeholder="만들고 싶은 옷, 참고 이미지 유무 등을 적어 주세요."></textarea></label>
+      <button class="btn" type="submit">메일로 문의 보내기</button>
+      <p class="hint">버튼을 누르면 사용 중인 메일 앱이 열리며 내용이 자동으로 채워집니다. 사진·도식화 파일은 메일에 직접 첨부해 주세요.</p>
+      <div class="ok" id="ok" role="status">메일 앱이 열리지 않으면 13312852767@163.com 으로 직접 보내 주세요. 아래 내용을 복사해 쓰셔도 됩니다.<br><br><span id="copy" style="white-space:pre-wrap"></span></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>KY FACTORY</b><br>Women's apparel factory · Guangzhou, China · Since 2011</div>
+    <div>13312852767@163.com<br>한국 지사 010-7769-8260<br><a href="https://www.instagram.com/kyfactory_official/" rel="noopener">Instagram @kyfactory_official</a></div>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
+  <button id="lbx" aria-label="닫기">&times;</button>
+  <img id="lbimg" alt=""><p id="lbcap"></p>
+</div>
+
+<script>
+// 모바일 메뉴
+const menu=document.getElementById('menu'),nl=document.getElementById('navlist');
+menu.onclick=()=>{const on=nl.classList.toggle('on');menu.setAttribute('aria-expanded',on)};
+nl.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nl.classList.remove('on');menu.setAttribute('aria-expanded',false)}));
+
+// 갤러리 분류
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-pressed',x===t));
+  document.querySelectorAll('.card').forEach(c=>c.hidden=!(t.dataset.f==='all'||c.dataset.c===t.dataset.f));
+});
+
+// 라이트박스
+const lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg'),lbcap=document.getElementById('lbcap');
+document.querySelectorAll('.card').forEach(c=>c.onclick=()=>{
+  const i=c.querySelector('img');lbimg.src=i.src;lbimg.alt=i.alt;lbcap.textContent=c.querySelector('span').textContent;lb.classList.add('on');
+});
+const closeLb=()=>lb.classList.remove('on');
+lb.onclick=e=>{if(e.target!==lbimg)closeLb()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLb()});
+
+// 문의 → 메일 앱
+document.getElementById('f').addEventListener('submit',e=>{
+  e.preventDefault();
+  const f=e.target,v=n=>f.elements[n].value.trim();
+  for(const n of ['name','email','msg']){ if(!v(n)){f.elements[n].focus();return} }
+  if(!/^\S+@\S+\.\S+$/.test(v('email'))){f.elements.email.focus();return}
+  const subject=`[협업 문의] ${v('name')} - ${v('type')}`;
+  const body=`이름/브랜드: ${v('name')}\n회신 메일: ${v('email')}\n연락처: ${v('tel')}\n문의 종류: ${v('type')}\n품목: ${v('item')}\n예상 수량·희망 납기: ${v('qty')}\n\n[문의 내용]\n${v('msg')}`;
+  document.getElementById('copy').textContent=`제목: ${subject}\n\n${body}`;
+  document.getElementById('ok').classList.add('on');
+  location.href=`mailto:13312852767@163.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+});
+</script>
+</body>
+</html>
